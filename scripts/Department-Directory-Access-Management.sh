@@ -10,8 +10,8 @@ ls
 
 #3. Create sample files in the technical departments and monthly reports
 touch linux/linux_basics.txt linux/linux_commands.txt linux/linux_permissions.txt
-touch cloud/cloud_basics.txt cloud/cloud_services cloud/cloud_storage.txt
-touch cybersecurity/security_basics cybersecurity/firewall_notes.txt cybersecurity/network_basics.txt
+touch cloud/cloud_basics.txt cloud/cloud_services.txt cloud/cloud_storage.txt
+touch cybersecurity/security_basics.txt cybersecurity/firewall_notes.txt cybersecurity/network_basics.txt
 touch reports/{september,october,november,december}_report.txt
 ls linux/ cloud/ cybersecurity/ reports/
 
